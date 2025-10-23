@@ -403,8 +403,10 @@ if(WIN32)
         target_link_libraries(vulkan PRIVATE OneCoreUAP.lib LIBCMT.LIB LIBCMTD.LIB LIBVCRUNTIME.LIB LIBUCRT.LIB)
         set_target_properties(vulkan PROPERTIES LINK_FLAGS "/NODEFAULTLIB")
     else()
-       target_link_libraries(vulkan PRIVATE cfgmgr32)
+        target_link_libraries(vulkan PRIVATE cfgmgr32)
     endif()
+
+    target_link_options(vulkan PRIVATE "/INCREMENTAL:NO")
 
 else()
     if(APPLE)
