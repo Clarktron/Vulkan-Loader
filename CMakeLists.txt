@@ -33,7 +33,7 @@ set(API_TYPE "vulkan")
 
 add_subdirectory(scripts)
 
-set(CMAKE_C_STANDARD 99)
+set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
 set(CMAKE_C_VISIBILITY_PRESET "hidden")
