@@ -406,7 +406,9 @@ if(WIN32)
         target_link_libraries(vulkan PRIVATE cfgmgr32)
     endif()
 
-    target_link_options(vulkan PRIVATE "/INCREMENTAL:NO")
+    if(MSVC)
+        target_link_options(vulkan PRIVATE "/INCREMENTAL:NO")
+    endif()
 
 else()
     if(APPLE)
